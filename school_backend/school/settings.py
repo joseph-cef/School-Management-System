@@ -4,7 +4,7 @@ from datetime import timedelta
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = 'your-secret-key-here'
+SECRET_KEY = 'u8f^v&3!x#z@7p$gq9l0k*e2w6t1r4y5m^a8b!c$h'
 
 DEBUG = True
 
